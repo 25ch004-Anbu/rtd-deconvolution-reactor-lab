@@ -1,0 +1,9 @@
+{
+  "project_id": "B-03",
+  "data_origin": "synthetic_pulse_tracer",
+  "t_mean": 5.999230881086471,
+  "N_tanks": 4.206633324203718,
+  "X_segregated": 0.7226752095795538,
+  "X_PFR": 0.7768269323199909,
+  "X_CSTR": 0.5999692328771011
+}
